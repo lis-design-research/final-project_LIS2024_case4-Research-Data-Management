@@ -7,7 +7,6 @@ This repository contains a **student-created, LibGuide-style research data manag
 ## Files
 
 - `index.html`: Website content, styling, navigation, and interactive elements. CSS and JavaScript are included in this file.
-- `FinalDesignAdaptations.docx`: Supporting design-adaptations document supplied with the original draft repository.
 
 ## Preview and publish using GitHub Pages
 
